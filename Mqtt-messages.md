@@ -1,0 +1,1 @@
+Describe Mqtt messages manage by MqttOwfs daemon
