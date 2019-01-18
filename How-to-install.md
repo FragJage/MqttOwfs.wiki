@@ -14,3 +14,16 @@ After the build, you are in MqttOwfs folder.
 Before start, see [configuration page](https://github.com/FragJage/MqttOwfs/wiki/Configuration)
 
 `sudo MqttOwfs -start`
+
+## Daemon settings
+* You can specify a configuration file with `--configfile` option or `-f`.
+
+For example : `MqttOwfs --configfile /home/user/MyOwfsMqtt.conf`
+
+* You can set the debug level and the debug destination with `--loglevel` option or `-l` and `--logdestination` option or `-d`.
+
+For example : `MqttOwfs --loglevel 2 --logdestination cout`
+
+Possible values for loglevel : 1 to 7 or FATAL, ERROR, WARNING, INFO, DEBUG, VERBOSE, TRACE
+
+Possible values for logdestination : cout, cerr, clog or a file
