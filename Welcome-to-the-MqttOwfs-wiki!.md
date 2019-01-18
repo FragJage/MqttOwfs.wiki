@@ -1,5 +1,3 @@
-# Welcome to the MqttOwfs wiki!
-
 ## Introduction
 MqttOwfs is a daemon to send Mqtt message for state device and receive Mqtt command for input device. MqttOwfs use owserver, the backend component of the OWFS 1-wire bus control system. See http://owfs.org/ for more information on OWFS 1-wire bus control system.
 
