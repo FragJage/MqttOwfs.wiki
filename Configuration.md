@@ -43,8 +43,8 @@ round = 1
 ## mqtt section
  - `server` to define mqtt server ip address (default 127.0.0.1)
  - `port` to define mqtt server port TCP (default 1883)
- - `keepalive` specifie keepalive, in second (default 300)
- - `topic` specifie the topic (default owfs)
+ - `keepalive` specify keepalive, in second (default 300)
+ - `topic` specify the topic (default owfs)
 
 ## log section
  - `level` to define log level, 1 to 7 (default 1)
@@ -53,3 +53,13 @@ round = 1
  - `function` to limit log on a single function
 
 ## Others sections
+Other sections allow you to manually define devices. The name of the section must be the folder to read the owfs device value.
+ - `displayname` to modify the device name in the mqtt topic
+ - `round` to round the value (1 to round to one decimal place)
+
+Example of section to have a mqtt message for a DS2438, VDD value :
+```
+[26000026D90000/VDD]
+displayname = MyDS2438voltage
+round = 1
+```
