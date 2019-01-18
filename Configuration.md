@@ -40,6 +40,8 @@ round = 1
  - `pressurescale` (default Mbar)
  - `uncachedread` (default false)
 
-
-## owfs mqtt
-(...)
+## mqtt section
+ - `server` to define mqtt server ip address (default 127.0.0.1)
+ - `port` to define mqtt server port TCP (default 1883)
+ - `keepalive` specifie keepalive, in second (default 300)
+ - `topic` specifie the topic (default owfs)
