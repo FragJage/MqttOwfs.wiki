@@ -1,4 +1,7 @@
 ## Location
+You can find the configuration file to `/etc/MqttOwfs.conf`.
+
+To specify another folder or configuration file see daemon settings on [How to install](https://github.com/FragJage/MqttOwfs/wiki/How-to-install).
 
 ## Sample of configuration file
 ```
@@ -31,8 +34,8 @@ round = 1
 ## owfs section
  - `server` to define owfs server ip address (default 127.0.0.1).
  - `port` to define owfs server port TCP (default 4304).
- - `devicesinterval` specifie interval to refresh devices list, in second (default 5)
- - `valuesinterval` specifie interval to refresh devices value, in second (default 4)
+ - `devicesinterval` specifie interval to refresh devices list, in second (default 90)
+ - `valuesinterval` specifie interval to refresh devices value, in second (default 10)
  - `temperaturescale` (default C)
  - `pressurescale` (default Mbar)
  - `uncachedread` (default false)
