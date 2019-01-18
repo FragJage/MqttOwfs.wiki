@@ -9,3 +9,8 @@ MqttOwfs is a daemon to send Mqtt message for state device and receive Mqtt comm
  - All devices are supported by simple configuration file
  - OWFS can be install to another server
  - Possibility to set temperature and pressure unit
+
+## How to
+ - [How to build](https://github.com/FragJage/MqttOwfs/wiki/How-to-build)
+ - [How to install](https://github.com/FragJage/MqttOwfs/wiki/How-to-install)
+ - [How to configure](https://github.com/FragJage/MqttOwfs/wiki/Configuration)
