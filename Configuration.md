@@ -45,3 +45,11 @@ round = 1
  - `port` to define mqtt server port TCP (default 1883)
  - `keepalive` specifie keepalive, in second (default 300)
  - `topic` specifie the topic (default owfs)
+
+## log section
+ - `level` to define log level, 1 to 7 (default 1)
+ - `destination` to specifie log destination cout, cerr, clog or a file (default cerr)
+ - `module` to limit log on a source file
+ - `function` to limit log on a single function
+
+## Others sections
