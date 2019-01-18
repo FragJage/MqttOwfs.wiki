@@ -11,5 +11,6 @@ After the build, you are in MqttOwfs folder.
 (...)
 
 ## Start daemon
-Before start, see [configuration page]()
+Before start, see [configuration page](https://github.com/FragJage/MqttOwfs/wiki/Configuration)
+
 `sudo MqttOwfs -start`
