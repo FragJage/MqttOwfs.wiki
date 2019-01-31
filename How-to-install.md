@@ -15,6 +15,12 @@ Before start, see [configuration page](https://github.com/FragJage/MqttOwfs/wiki
 
 `sudo MqttOwfs -start`
 
+or
+
+`sudo MqttOwfs -console` for console mode.
+
+You can stop and restart the daemon with `-stop` and `-restart` option.
+
 ## Daemon settings
 * You can specify a configuration file with `--configfile` option or `-f`.
 
