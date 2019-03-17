@@ -29,13 +29,18 @@ function=
 [0589454659845/temperature9]
 displayname = TemperatureSalon
 round = 1
+
+[0100A5DA59845/ispresent]
+displayname = door
+refreshinterval = 1
+uncachedread = true
 ```
 
 ## owfs section
  - `server` to define owfs server ip address (default 127.0.0.1).
  - `port` to define owfs server port TCP (default 4304).
- - `devicesinterval` specifie interval to refresh devices list, in second (default 90)
- - `valuesinterval` specifie interval to refresh devices value, in second (default 10)
+ - `devicesinterval` specify interval to refresh devices list, in second (default 90)
+ - `valuesinterval` specify interval to refresh devices value, in second (default 10)
  - `temperaturescale` (default C)
  - `pressurescale` (default Mbar)
  - `uncachedread` (default false)
@@ -62,4 +67,18 @@ Example of section to have a mqtt message for a DS2438, VDD value :
 [26000026D90000/VDD]
 displayname = MyDS2438voltage
 round = 1
+```
+
+In version 1.1 :
+ - `refreshinterval` to specify a specific refresh value interval (by default valueinterval in owfs section)
+ - `uncachedread` set to true to read uncached value (by default value of uncachedread in owfs section)
+
+There is specific folder to know if a device is online on the one wire bus : `/ispresent`. It's not use `present` folder of owfs because it's deprecated. This feature rescan one wire.
+
+Example of section to have a mqtt message to know if a DS2401 is online :
+```
+[0100A5DA59845/ispresent]
+displayname = door
+refreshinterval = 1
+uncachedread = true
 ```
