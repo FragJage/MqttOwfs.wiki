@@ -33,3 +33,6 @@ For example : `MqttOwfs -console --loglevel 2 --logdestination cout`
 Possible values for loglevel : 1 to 7 or FATAL, ERROR, WARNING, INFO, DEBUG, VERBOSE, TRACE
 
 Possible values for logdestination : cout, cerr, clog or a file
+
+## Other parameter
+In version 1.1, `-version` display the version's daemon.
