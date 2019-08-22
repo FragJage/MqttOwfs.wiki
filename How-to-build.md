@@ -34,3 +34,4 @@ git submodule foreach git pull
 cmake . -G"Unix Makefiles"
 make
 ```
+If `git submodule foreach git pull` failed (all subfolders of dependencies are empty), you can try `git submodule update --recursive`.
