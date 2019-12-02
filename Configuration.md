@@ -15,8 +15,7 @@ pressurescale=Mbar
 uncachedread=false
 
 [mqtt]
-server=127.0.0.1
-port=1883
+server=tcp://127.0.0.1:1883
 keepalive=300
 topic=owfs
 
@@ -46,8 +45,7 @@ uncachedread = true
  - `uncachedread` (default false)
 
 ## mqtt section
- - `server` to define mqtt server ip address (default 127.0.0.1)
- - `port` to define mqtt server port TCP (default 1883)
+ - `server` to define mqtt server url (default tcp://127.0.0.1:1883)
  - `keepalive` specify keepalive, in second (default 300)
  - `topic` specify the topic (default owfs)
 
