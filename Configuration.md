@@ -55,6 +55,9 @@ uncachedread = true
  - `module` to limit log on a source file
  - `function` to limit log on a single function
 
+## Comments
+To comment a line don't use character # but character ;
+
 ## Others sections
 Other sections allow you to manually define devices. The name of the section must be the folder to read the owfs device value.
  - `displayname` to modify the device name in the mqtt topic
