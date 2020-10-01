@@ -46,8 +46,11 @@ uncachedread = true
 
 ## mqtt section
  - `server` to define mqtt server url (default tcp://127.0.0.1:1883)
- - `keepalive` specify keepalive, in second (default 300)
  - `topic` specify the topic (default owfs)
+ - `keepalive` specify keepalive, in second (default 300)
+ - `timeout` specify the timeout, in second (default 5)
+ - `user` specify a user for mqtt authentication
+ - `password` specify a password for mqtt authentication, not use if user is empty
 
 ## log section
  - `level` to define log level, 1 to 7 (default 1)
@@ -62,6 +65,8 @@ To comment a line don't use character # but character ;
 Other sections allow you to manually define devices. The name of the section must be the folder to read the owfs device value.
  - `displayname` to modify the device name in the mqtt topic
  - `round` to round the value (1 to round to one decimal place)
+ - `refreshinterval` to specify a specific refresh value interval (by default valueinterval in owfs section)
+ - `uncachedread` set to true to read uncached value (by default value of uncachedread in owfs section)
 
 Example of section to have a mqtt message for a DS2438, VDD value :
 ```
@@ -69,17 +74,12 @@ Example of section to have a mqtt message for a DS2438, VDD value :
 displayname = MyDS2438voltage
 round = 1
 ```
-
-In version 1.1 :
- - `refreshinterval` to specify a specific refresh value interval (by default valueinterval in owfs section)
- - `uncachedread` set to true to read uncached value (by default value of uncachedread in owfs section)
-
 There is specific folder to know if a device is online on the one wire bus : `/ispresent`. It's not use `present` folder of owfs because it's deprecated. This feature rescan one wire.
 
 Example of section to have a mqtt message to know if a DS2401 is online :
 ```
 [0100A5DA59845/ispresent]
 displayname = door
-refreshinterval = 1
+refreshinterval = 2
 uncachedread = true
 ```
