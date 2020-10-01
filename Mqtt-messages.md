@@ -10,3 +10,4 @@ You can send mqtt messages on owfs/command
 
 ## Received messages for device
 You can send mqtt messages on owfs/command/devicename to change the value of a device
+(this feature is not tested)
