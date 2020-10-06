@@ -30,8 +30,8 @@ To any problems see readme.md on https://github.com/eclipse/paho.mqtt.cpp.
 git clone https://github.com/FragJage/MqttOwfs
 cd MqttOwfs
 git submodule init
-git submodule foreach git pull
+git submodule update --recursive
 cmake . -G"Unix Makefiles"
 make
 ```
-If `git submodule foreach git pull` failed (all subfolders of dependencies are empty), you can try `git submodule update --recursive`.
+If `git submodule update --recursive` failed (all subfolders of dependencies are empty), you can try `git submodule foreach git pull`.
