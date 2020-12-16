@@ -84,10 +84,10 @@ exit 0
 - Manual start
 ```
    cd /etc/init.d
-   sudo service mqttowfs start
+   sudo ./mqttowfs start
 ```
 - Manual stop
 ```
    cd /etc/init.d
-   sudo service mqttowfs stop
+   sudo ./mqttowfs stop
 ```
