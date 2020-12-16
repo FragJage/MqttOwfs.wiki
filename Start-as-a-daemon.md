@@ -1,5 +1,9 @@
-# IN CONSTRUCTION ... PLEASE WAIT...
-With init.d
+## Start MqttOwfs as daemon with init.d
+
+### Configuration
+Copy `MqttOwfs` to `/usr/bin`. 
+Create file named `mqttowfs` in `/etc/init.d` with content below.
+
 ```
 #!/bin/sh
 
@@ -72,11 +76,18 @@ esac
 exit 0
 ```
 
-sudo mv /etc/init.d/mqttowfs
-cd /etc/init.d
-sudo chmod 755 mqttowfs
-sudo update-rc.d mqttowfs defaults 97 03
+- Go to init.d folder : `cd /etc/init.d`
+- Give execution permission : `sudo chmod 755 mqttowfs`
+- Add daemon in start list : `sudo update-rc.d mqttowfs defaults 97 03`
 
-cd /etc/init.d
-sudo service mqttowfs start
-sudo service mqttowfs stop
+### Common commands
+- Manual start
+```
+   cd /etc/init.d
+   sudo service mqttowfs start
+```
+- Manual stop
+```
+   cd /etc/init.d
+   sudo service mqttowfs stop
+```
