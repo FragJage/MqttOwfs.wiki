@@ -21,7 +21,7 @@ Without configuration a DS2438 send three topic
 1. /owfs/26.123456000000/humidity
 1. /owfs/26.123456000000/temperature
 
-To retrieve the old functioning for this device, you can add a new section in configuration file
+To retrieve the old functioning for this device (before v2.0), you can add a new section in configuration file
 ```
 [26.123456000000/VDD]
 displayname = 26.123456000000
