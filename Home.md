@@ -16,3 +16,6 @@ MqttOwfs is a daemon to send Mqtt message for state device and receive Mqtt comm
  - [How to build](https://github.com/FragJage/MqttOwfs/wiki/How-to-build)
  - [How to install](https://github.com/FragJage/MqttOwfs/wiki/How-to-install)
  - [How to configure](https://github.com/FragJage/MqttOwfs/wiki/Configuration)
+
+## Breaking change on v2.0
+ - Breaking change on default reading values, see  [Default reading values](https://github.com/FragJage/MqttOwfs/wiki/Default-reading-values)
