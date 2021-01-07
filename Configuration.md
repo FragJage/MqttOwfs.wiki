@@ -47,13 +47,13 @@ uncachedread = true
  - `topic` specify the topic (default owfs)
  - `keepalive` specify keepalive, in second (default 300)
 
-More informations in common mqtt daemon library [here](https://github.com/FragJage/MqttDaemon/wiki/Configuration).
+More options in wiki of mqtt daemon library [here](https://github.com/FragJage/MqttDaemon/wiki/Configuration).
 
 ## log section
  - `level` to define log level, 1 to 7 (default 1)
  - `destination` to specifie log destination cout, cerr, clog or a file (default cerr)
 
-More informations in common mqtt daemon library [here](https://github.com/FragJage/MqttDaemon/wiki/Configuration).
+More options in wiki of mqtt daemon library [here](https://github.com/FragJage/MqttDaemon/wiki/Configuration).
 
 ## Comments
 To comment a line don't use character # but character ;
