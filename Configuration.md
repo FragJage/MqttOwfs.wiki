@@ -22,8 +22,6 @@ topic=owfs
 [log]
 level=1
 destination=cerr
-module=
-function=
 
 [0589454659845/temperature9]
 displayname = TemperatureSalon
@@ -48,15 +46,14 @@ uncachedread = true
  - `server` to define mqtt server url (default tcp://127.0.0.1:1883)
  - `topic` specify the topic (default owfs)
  - `keepalive` specify keepalive, in second (default 300)
- - `timeout` specify the timeout, in second (default 5)
- - `user` specify a user for mqtt authentication
- - `password` specify a password for mqtt authentication, not use if user is empty
+
+More informations in common mqtt daemon library [here](https://github.com/FragJage/MqttDaemon/wiki/Configuration).
 
 ## log section
  - `level` to define log level, 1 to 7 (default 1)
  - `destination` to specifie log destination cout, cerr, clog or a file (default cerr)
- - `module` to limit log on a source file
- - `function` to limit log on a single function
+
+More informations in common mqtt daemon library [here](https://github.com/FragJage/MqttDaemon/wiki/Configuration).
 
 ## Comments
 To comment a line don't use character # but character ;
